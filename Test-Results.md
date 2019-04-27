@@ -2,10 +2,10 @@ This page is about where we are with supporting a different devices.
 
 |        Device           |    OS         | USB | Start | D415 | D435i | View | Edit |
 | ----------------------- | ------------- | --- | :---: | :--: | :---: | :--: | :--: |
-| ASUS ZenFone 2 Laser    | Android 5.0.2 | 2.0 | O[1]  | D    | X     | X    | ?    |
+| ASUS ZenFone 2 Laser    | Android 5.0.2 | 2.0 | O[^1] | D    | X     | X    | ?    |
 | Lenovo Phab 2 Pro Tango | Android 6.0.1 | 2.0 | O     | D    | X     | X    | ?    |
 | ASUS ZenFone AR         | Android 7.0   | 2.0 | O     | X    | X     | X    | ?    |
 | Samsung Galaxy S8 *root | Android 7.0   | 3.1 | O     | O    | O     | O    | O    |
 | Xiaomi Redmi Note 7 Pro | Android 8.1.0 | 2.0 | O     | D    | X     | X    | ?    |
 
-[1]: Issue with symbols font
+[^1]: Issue with symbols font
