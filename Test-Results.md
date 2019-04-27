@@ -6,7 +6,7 @@ This page is about where we are with supporting a different devices.
 | Lenovo Phab 2 Pro Tango | Android 6 | 2.0 | O     | ?     | ?     | ?    | ?    |
 | ASUS ZenFone AR         | Android 7 | 2.0 | O     | ?     | ?     | ?    | ?    |
 | Samsung Galaxy S8 *root | Android 7 | 3.1 | O     | O     | O     | O    | O    |
-| Xiaomi Redmi Note 7 Pro | Android 8 | 2.0 | O     | ?     | ?     | ?    | ?    |
+| Xiaomi Redmi Note 6 Pro | Android 8 | 2.0 | O     | ?     | ?     | ?    | ?    |
 
 * O: Working well
 * X: Not working
