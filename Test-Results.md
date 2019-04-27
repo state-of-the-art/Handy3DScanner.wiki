@@ -7,5 +7,3 @@ This page is about where we are with supporting a different devices.
 | ASUS ZenFone AR         | Android 7.0   | 2.0 | O     | ?     | ?     | ?    | ?    |
 | Samsung Galaxy S8 *root | Android 7.0   | 3.1 | O     | O     | O     | O    | O    |
 | Xiaomi Redmi Note 7 Pro | Android 8.1.0 | 2.0 | O     | ?     | ?     | ?    | ?    |
-
-[^1]: Issue with symbols font
