@@ -11,6 +11,7 @@ The most important requirement for the phone is support of USB 3.1 speeds, becau
 | [Google Pixel](https://www.gsmarena.com/google_pixel-8346.php) | Pixel | Oct 2016 | Android 9 | USB-C 3.0 | ES 3.2 |
 
 ## [Realsense Cameras D400](https://www.intelrealsense.com/)
+[[doc/d400-cameras.jpg|alt=D400 cameras]]
 This cameras are a huge step forward in quality of the pointclouds capture - most of them have embedded ir-projector to simplify the stereo images comparison and boost the model quality for each capture. They are perfect for 0.1-10m range (mug, people, car, interiors) scanning.
 
 * [D415](https://www.intelrealsense.com/depth-camera-d415/#tech_specs_product)
@@ -21,6 +22,7 @@ This cameras are a huge step forward in quality of the pointclouds capture - mos
   * [D400 50-pin Interposer](https://www.mouser.com/ProductDetail/intel/82635dsitr50p/?qs=wd5RIQLrsJhIJqpBcxiaKQ%3D%3D)
 
 ## Cables and adapters
+[[doc/cables.jpg|alt=Cables]]
 Quite important part of the setup - quality of the cable is really matters if you want to make sure your phone will recognize the camera. Please avoid any weird ways to connect the phone & D400 camera - that could lead to not detected camera or even breaking your phone.
 
 > We're not responsible for any damage to your hardware - please be careful and use a good quality components.
