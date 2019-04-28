@@ -1,4 +1,4 @@
-This page is about where we are with supporting different phones ([devices info](../Test-Devices)).
+This page is about where we are with supporting different phones ([devices info](Test-Devices)).
 
 |        Device           |    OS     | USB | Start | D415  | D435i | View | Edit |
 | ----------------------- | --------- | --- | :---: | :---: | :---: | :--: | :--: |
