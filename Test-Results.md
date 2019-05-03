@@ -9,6 +9,7 @@ This page is about where we are with supporting different phones ([devices info]
 | ASUS ZenFone AR         | Android 7 | 2.0 | O | O | O | O | O | O | O |
 | Samsung Galaxy S8 *root | Android 7 | 3.1 | O | O | O | O | O | O | O |
 | Xiaomi Redmi Note 6 Pro | Android 8 | 2.0 | O | O | O | O | O | O | O |
+| Google Pixel            | Android 9 | 3.0 | O | ? | O | O | ? | ? | ? |
 
 * O: Test passed (could have minor issues)
 * X: Test failed
