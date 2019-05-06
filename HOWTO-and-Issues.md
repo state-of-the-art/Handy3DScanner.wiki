@@ -47,8 +47,8 @@ Let's go through the steps and check what kind of issues you can find:
     * USB protocol version is changed, but there is no stream video is available
         * Probably the issue with USB speed - it's to low too allow even minimal fps settings. We will improve the notification system to make sure users can see what's happening: [#39](../issues/39).
     * Stream video are slow. USB 3 could provide 30 fps on max settings, USB 2 only 6 fps. If fps is lower than that [#40](../issues/40)
-        * Maybe CPU of your device is slow - try to lower the depth filtering settings [#21](../issues/21)
-        * Sometimes USB just can't allow more than one stream at a time (USB 2.0 for example), so disabling of the additional streams [#21](../issues/21) could help here.
+        * Maybe CPU of your device is slow - try to lower the depth filtering settings (disable filters in `Camera.Streams.Depth`)
+        * Sometimes USB just can't allow more than one stream at a time (USB 2.0 for example), so disabling of the color stream in `Camera.Streams` could help here.
 
 ### Camera hardware issues
 I saw just one camera issue when I tried to use D435 camera that was connected to a smartphone and at the same time charging the phone using the Qi (wireless) charger: I was not able to detect the camera anymore (neither on smartphone or desktop) - it's not showing up as a connected usb device.
