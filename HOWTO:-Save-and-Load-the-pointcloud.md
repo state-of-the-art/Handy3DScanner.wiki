@@ -38,7 +38,7 @@ How to use it:
 [[doc/two_selected_pointclouds_edit_tab.png|alt=Two selected pointclouds]]
 2. Click on the glTF2 export button
 [[doc/export_scene_to_glb.png|alt=Exporting scene to glTF 2.0 format]]
-3. Select directory, choose some name for the `glb` file and click `Select`
+3. Select directory, choose some name for the `glb` file and click `Save` button
 [[doc/select_glb_file_to_export.png|alt=Select directory & glb file name]]
 4. It will take some time to export & compress the scene (depends on the number of pointclouds & compression settings).
 5. *Done* - your glb file is ready.
