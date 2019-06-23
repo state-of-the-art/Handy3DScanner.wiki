@@ -27,3 +27,20 @@ Now the opposite operation - you want to open the saved pointcloud.
 4. Select the pointcloud you just opened:
 [[doc/list_selected_point_cloud.png|alt=List with selected point cloud]]
 5. *Done* - now you can see your captured pointcloud
+
+## Export the scene
+In `v0.4.0` we added support to export the 3d scene. It stores the current visible meshes & camera position into the binary glTF 2.0 `glb` format (using [Draco](https://google.github.io/draco/) compression by default, but could be disabled in settings).
+
+> *WARNING*: this format is only for export and couldn't be imported right now. Also be careful - it could loss the data about the captured pointcloud (for example if you will set some custom compression settings), so be careful.
+
+How to use it:
+1. Open/Capture your pointclouds and select the ones you want to save:
+[[doc/two_selected_pointclouds_edit_tab.png|alt=Two selected pointclouds]]
+2. Click on the glTF2 export button
+[[doc/export_scene_to_glb.png|alt=Exporting scene to glTF 2.0 format]]
+3. Select directory, choose some name for the `glb` file and click `Select`
+[[doc/select_glb_file_to_export.png|alt=Select directory & glb file name]]
+4. It will take some time to export & compress the scene (depends on the number of pointclouds & compression settings).
+5. *Done* - your glb file is ready.
+
+Also please check `Save.glTF2` settings section - you can disable compression: some software (like Blender) still don't support [Draco glTF 2 extension](https://github.com/KhronosGroup/glTF/tree/master/extensions/2.0/Khronos/KHR_draco_mesh_compression).
