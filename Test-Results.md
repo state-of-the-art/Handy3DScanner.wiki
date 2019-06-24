@@ -5,7 +5,7 @@ This page is about where we are with supporting different phones ([devices info]
 |        Device           |    OS     | USB | Start | D415  | D435i | FPS | Edit | Save | Load | Export |
 | ----------------------- | --------- | --- | :---: | :---: | :---: | :-: | :--: | :--: | :--: | :----: |
 | ASUS ZenFone 2 Laser    | Android 5 | 2.0 | O | O | O | 1.4 | O | O | O | O |
-| Lenovo Phab 2 Pro Tango | Android 6 | 2.0 | O | C | X | 6 | O | O | O | O |
+| Lenovo Phab 2 Pro Tango | Android 6 | 2.0 | O | C | X | 1 | O | O | O | O |
 | ASUS ZenFone AR         | Android 7 | 2.0 | O | O | O | 6 | O | O | O | O |
 | Samsung Galaxy S8 *root | Android 7 | 3.1 | O | O | O | 14 | O | O | O | O |
 | Motorola Moto Z2 Play   | Android 8 | 3.1 | O | O | O | 3.5 | O | O | O | O |
