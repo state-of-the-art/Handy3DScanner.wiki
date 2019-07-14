@@ -40,6 +40,7 @@ Let's go through the steps and check what kind of issues you can find:
         * Check your camera - it should easily connect to the desktop as an usb device using standard USB/USB-C cable
         * Check your cable (and adapter) - it should be good. It's better to buy well-known cables with USB version that your phone is supported. Try another cable or contact the cable manufacturer support.
         * Check the phone - it is supporting OTG? USB host is ok? And so on.
+        * Reboot your phone - sometimes USB stack is failing and making connecting any USB device impossible.
     * We are working on implementation of the bug handler [#38](../issues/38), when the application will monitor the system and allow to send email to Handy 3D Scanner support team with the details about the failure.
 4. User approving the access by clicking "Ok" button and application initializing the camera and starting the stream
     * USB protocol version is changed, but another request about the USB device access is popped up
