@@ -1,15 +1,15 @@
 ## Phones
 The most important requirement for the phone is support of USB 3.1 speeds, because amount of data flowing through the connection (1080p,720p/30fps for a number of channels) is enormous for the usual USB 2.0. We supporting USB 2.0 connection, but it will not be the best user experience.
 
-|        Device           | Model | Release Date |    OS         | USB | OpenGL |
-| ----------------------- | ----- | ---- | ------------- | --- | --- |
-| [ASUS ZenFone 2 Laser](https://www.gsmarena.com/asus_zenfone_2_laser_ze500kl-7474.php) | ZE500KL | Aug 2015 | Android 5.0.2 | microUSB 2.0 | ES 3.0 |
-| [Lenovo Phab 2 Pro Tango](https://www.gsmarena.com/lenovo_phab2_pro-8145.php) | PB2-690Y | Jun 2016 | Android 6.0.1 | microUSB 2.0 | ES 3.1 |
-| [ASUS ZenFone AR](https://www.gsmarena.com/asus_zenfone_ar_zs571kl-8502.php) | V570KL | Jan 2017 | Android 7.0 | USB-C 2.0 | ES 3.2 |
-| [Samsung Galaxy S8](https://www.gsmarena.com/samsung_galaxy_s8-8161.php#g950u) *root | G950U1 | Jun 2017 | Android 7.0 | USB-C 3.1 | ES 3.2 |
-| [Motorola Moto Z2 Play](https://www.gsmarena.com/motorola_moto_z2_play-8674.php) | XT1710-02 | Jun 2017 | Android 8.0 | USB-C 3.1 | ES 3.2 |
-| [Xiaomi Redmi Note 6 Pro](https://www.gsmarena.com/xiaomi_redmi_note_6_pro-9333.php) | M1806E7TG | Oct 2018 | Android 8.1.0 | microUSB 2.0 | ES 3.2 |
-| [Google Pixel](https://www.gsmarena.com/google_pixel-8346.php) | Pixel | Oct 2016 | Android 9 | USB-C 3.0 | ES 3.2 |
+| Device | Model | Arch | Release Date | OS | USB | OpenGL |
+| ------ | ----- | ---- | ------------ | -- | --- | ------ |
+| [ASUS ZenFone 2 Laser](https://www.gsmarena.com/asus_zenfone_2_laser_ze500kl-7474.php) | ZE500KL | ARM64 | Aug 2015 | Android 5.0.2 | microUSB 2.0 | ES 3.0 |
+| [Lenovo Phab 2 Pro Tango](https://www.gsmarena.com/lenovo_phab2_pro-8145.php) | PB2-690Y | ARM64 | Jun 2016 | Android 6.0.1 | microUSB 2.0 | ES 3.1 |
+| [ASUS ZenFone AR](https://www.gsmarena.com/asus_zenfone_ar_zs571kl-8502.php) | V570KL | ARM64 | Jan 2017 | Android 7.0 | USB-C 2.0 | ES 3.2 |
+| [Samsung Galaxy S8](https://www.gsmarena.com/samsung_galaxy_s8-8161.php#g950u) *root | G950U1 | ARM64 | Jun 2017 | Android 7.0 | USB-C 3.1 | ES 3.2 |
+| [Motorola Moto Z2 Play](https://www.gsmarena.com/motorola_moto_z2_play-8674.php) | XT1710-02 | ARMv7 | Jun 2017 | Android 8.0 | USB-C 3.1 | ES 3.2 |
+| [Xiaomi Redmi Note 6 Pro](https://www.gsmarena.com/xiaomi_redmi_note_6_pro-9333.php) | M1806E7TG | ARM64 | Oct 2018 | Android 8.1.0 | microUSB 2.0 | ES 3.2 |
+| [Google Pixel](https://www.gsmarena.com/google_pixel-8346.php) | Pixel | Oct 2016 | Android 9 | ARM64 | USB-C 3.0 | ES 3.2 |
 
 ## [Realsense Cameras D400](https://www.intelrealsense.com/)
 [[doc/d400-cameras.jpg|alt=D400 cameras]]
