@@ -13,7 +13,7 @@ This page is about where we are with supporting different phones ([devices info]
 | Lenovo Phab 2 Pro Tango | Android 6 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | ASUS ZenFone AR         | Android 7 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Samsung Galaxy S8 *root | Android 7 | 3.1 | O | O | O | 12 | O | O | O | O | O |
-| Motorola Moto Z2 Play   | Android 8 | 3.1 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Motorola Moto Z2 Play   | Android 8 | 3.1 | O | O | O | 4 | X | O | O | O | O |
 | Xiaomi Redmi Note 6 Pro | Android 8 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Google Pixel            | Android 9 | 3.0 | O | O | O | 9 | O | O | O | O | O |
 
