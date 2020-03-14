@@ -10,6 +10,7 @@ The most important requirement for the phone is support of USB 3.1 speeds, becau
 | [Motorola Moto Z2 Play](https://www.gsmarena.com/motorola_moto_z2_play-8674.php) | XT1710-02 | ARMv7 | Jun 2017 | Android 8.0 | USB-C 3.1 | ES 3.2 |
 | [Xiaomi Redmi Note 6 Pro](https://www.gsmarena.com/xiaomi_redmi_note_6_pro-9333.php) | M1806E7TG | ARM64 | Oct 2018 | Android 8.1.0 | microUSB 2.0 | ES 3.2 |
 | [Google Pixel](https://www.gsmarena.com/google_pixel-8346.php) | Pixel | Oct 2016 | Android 9 | ARM64 | USB-C 3.0 | ES 3.2 |
+| [Samsung Galaxy S10](https://www.gsmarena.com/samsung_galaxy_s10-9536.php#sm-g973f/ds) *root | G973F | Mar 2019 | Android 10 | ARM64 | USB-C 3.1 | ES 3.2 |
 
 ## [Realsense Cameras D400](https://www.intelrealsense.com/)
 [[doc/d400-cameras.jpg|alt=D400 cameras]]
