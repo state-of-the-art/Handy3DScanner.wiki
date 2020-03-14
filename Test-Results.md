@@ -5,17 +5,18 @@ This page is about where we are with supporting different phones ([devices info]
 * *Lenovo Phab 2 Pro Tango* - Worse one to use with d400 cameras. Very unstable USB2 connection and limited power output don't allow to be sure: will camera connect or not... [#35](../issues/35)
 * *Motorola Moto Z2 Play* - Processor is the bottleneck, disabling `Camera.Streams.Depth` filters helping to get ~11fps
 
-## Version 0.5.0
+## Version 0.5.2
 
 |        Device           |    OS     | USB | Start | D415  | D435i | FPS | ARCore | Edit | Save | Load | Export |
 | ----------------------- | --------- | --- | :---: | :---: | :---: | :-: | :----: | :--: | :--: | :--: | :----: |
 | ASUS ZenFone 2 Laser    | Android 5 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Lenovo Phab 2 Pro Tango | Android 6 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | ASUS ZenFone AR         | Android 7 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| Samsung Galaxy S8 *root | Android 7 | 3.1 | O | O | O | 12 | O | O | O | O | O |
-| Motorola Moto Z2 Play   | Android 8 | 3.1 | O | O | O | 4 | X | O | O | O | O |
+| Samsung Galaxy S8 *root | Android 7 | 3.1 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Motorola Moto Z2 Play   | Android 8 | 3.1 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Xiaomi Redmi Note 6 Pro | Android 8 | 2.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| Google Pixel            | Android 9 | 3.0 | O | O | O | 9 | O | O | O | O | O |
+| Google Pixel            | Android 9 | 3.0 | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Samsung Galaxy S10 *root | Android 10 | 3.1 | O | O | ? | 15.3 | O | O | O | O | O |
 
 ## Version 0.4.0
 
