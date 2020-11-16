@@ -38,6 +38,7 @@ Let's go through the steps and check what kind of issues you can find:
         * Your phone is supporting OTG
     * If you can't see any notification about the connected device or "No camera connected" field is not changing to the USB version:
         * Check your camera - it should easily connect to the desktop as an usb device using standard USB/USB-C cable
+        * Try to rotate the USB-C connector on both sides of cable - recently I found that some positions are not working properly. Yeah I know it should work in both ways - but I realized that it's not correct sometimes...
         * Check your cable (and adapter) - it should be good. It's better to buy well-known cables with USB version that your phone is supported. Try another cable or contact the cable manufacturer support.
         * Check the phone - it is supporting OTG? USB host is ok? And so on.
         * Reboot your phone - sometimes USB stack is failing and making connecting any USB device impossible.
