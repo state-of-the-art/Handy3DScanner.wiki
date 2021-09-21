@@ -1,7 +1,7 @@
 Here we will explain how to save and load your captured pointcloud.
 
 ## Save pointclouds
-Ok, you just captured the pointcloud and want to save it.
+Ok, you just captured the pointcloud and want to save it. The pointclouds uses PCD binary (part of [PCL - point cloud library](https://pointclouds.org/) tools) format. It is suitable to interact with different software and easily convert the formats. H3DS uses compression for PCD files by default, which you can disable in Settings.
 
 1. Open the list of the captured pointclouds:
 [[doc/list_of_not_active_point_clouds.png|alt=List of not active point clouds]]
@@ -43,4 +43,4 @@ How to use it:
 4. It will take some time to export & compress the scene (depends on the number of pointclouds & compression settings).
 5. *Done* - your glb file is ready.
 
-Also please check `Save.glTF2` settings section - you can disable compression: some software (like Blender) still don't support [Draco glTF 2 extension](https://github.com/KhronosGroup/glTF/tree/master/extensions/2.0/Khronos/KHR_draco_mesh_compression).
+Also please check `Save.glTF2` settings section - you can disable compression: some software still don't support [Draco glTF 2 extension](https://github.com/KhronosGroup/glTF/tree/master/extensions/2.0/Khronos/KHR_draco_mesh_compression). Latest version (since ~v2.92) of Blender already can load Draco-compressed gltf2, so no worries about that.
