@@ -37,11 +37,13 @@ Let's go through the steps and check what kind of issues you can find:
         * You using a good cable, refer to the link to find the right cable
         * Your phone is supporting OTG
     * If you can't see any notification about the connected device or "No camera connected" field is not changing to the USB version:
+        * Check with Intel [RS Camera](https://play.google.com/store/apps/details?id=com.intel.realsense.camera&hl=en_US&gl=US) - if it doesn't recognize your phone than it's defensively issue with the OS part, camera or the cable.
         * Check your camera - it should easily connect to the desktop as an usb device using standard USB/USB-C cable
         * Try to rotate the USB-C connector on both sides of cable - recently I found that some positions are not working properly. Yeah I know it should work in both ways - but I realized that it's not correct sometimes...
         * Check your cable (and adapter) - it should be good. It's better to buy well-known cables with USB version that your phone is supported. Try another cable or contact the cable manufacturer support.
         * Check the phone - it is supporting OTG? USB host is ok? And so on.
         * Reboot your phone - sometimes USB stack is failing and making connecting any USB device impossible.
+        * Android 10 - contains a nasty bug with notification of the software about the connected cameras: [#68](../issues/68) - the workarounds are described there, but the better way to get avoid Android 10.
     * We are working on implementation of the bug handler [#38](../issues/38), when the application will monitor the system and allow to send email to Handy 3D Scanner support team with the details about the failure.
 4. User approving the access by clicking "Ok" button and application initializing the camera and starting the stream
     * USB protocol version is changed, but another request about the USB device access is popped up
